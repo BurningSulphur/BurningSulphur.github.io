@@ -1,3 +1,14 @@
+/*---------------------------------------------------Foreword------------------------------------------------------*/
+/*
+If you are looking at this for reference and you are just starting out all of this can be put inbetween <style> </style> in the <head> to save having to worry about another file
+
+But if you want to use the same styles across your website you can put them all in a .css file like this one
+
+Instead of <style> you put <link rel="stylesheet" href="styles.css"> in the <head>
+*/
+
+/*---------------------------------------------------Main stuff------------------------------------------------------*/
+
 body {
     background-color: whitesmoke;
 }
